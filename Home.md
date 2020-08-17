@@ -1,6 +1,7 @@
 Welcome to the bond-data wiki!
 
 # Repo Structure
+```
 bond-data
 ├── data
 │   ├── MERGED
@@ -21,7 +22,7 @@ bond-data
 │   └── trace_mergent_cols.jl
 ├── module_loader.sh
 └── corp_bond_data.jl
-
+```
 # TRACE Data
 - Raw files are quarterly files stored in ./data/TRACE
 - TRACE data is cleaned in 3 steps, adapted from (REFERENCE)
