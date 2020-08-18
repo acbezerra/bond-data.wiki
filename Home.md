@@ -49,7 +49,7 @@ Scripts that must be run once for every quarterly file can be parallelized.
 
 Script: trace_clean_step_1.jl
 
-Parallel jobs: see [Parallelization section](#parallelization)
+Parallel jobs: see [Parallelization](#parallelization)
 
 ## TRACE Cleanup - Step 2
 Done to ensure cancellations and reversals reported in subsequent quarters can be matched.
@@ -63,3 +63,5 @@ Script: trace_clean_step_2.jl
 
 
 Script: trace_clean_step_3.jl
+
+Parallel jobs: see [Parallelization](#parallelization)
