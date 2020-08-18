@@ -45,7 +45,7 @@ Scripts that must be run once for every quarterly file can be parallelized.
 ## TRACE Cleanup - Step 1
 1. Deletes TRACE transaction records with missing cusips;
 2. Splits data files into cancelled, reversed and original trade records dataframes by year/quarter;
-3. Saves files to ./data/TRACE/pre-processed/ dir.
+3. Saves files in `./data/TRACE/pre-processed/` dir.
 
 Script: trace_clean_step_1.jl
 
@@ -55,12 +55,15 @@ Parallel jobs: see [Parallelization](#parallelization)
 Done to ensure cancellations and reversals reported in subsequent quarters can be matched.
 1. Loads quarterly files produced in the TRACE Cleanup Step 1;
 2. Groups the quarterly records of cancelled and reversed trades by year;
-3. Saves cancelled and reversed dataframes' yearly files in ./data/TRACE/pre-processed/ dir.
+3. Saves cancelled and reversed dataframes' yearly files in `./data/TRACE/pre-processed/` dir.
 
 Script: trace_clean_step_2.jl
 
 ## TRACE Cleanup - Step 3
-
+1. Removes cancelled trades and their corresponding original reports;
+2. Removes reversals with missing `original message sequence number`;
+3. Removes reversals and their corresponding original reports.
+4. Saves processed files in `./data/TRACE/processed/` dir.
 
 Script: trace_clean_step_3.jl
 
