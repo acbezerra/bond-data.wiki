@@ -27,4 +27,9 @@ bond-data
 - Raw files are quarterly files stored in ./data/TRACE
 - TRACE data is cleaned in 3 steps, adapted from (REFERENCE)
 
+# Variables
+|Source | Variable | Type | Inputs |
+| --- | --- | --- | --- |
+| TRACE | trd_exctn_yr | Int64 | trd_exctn_dt |
+
 ## Step 1 - trace_clean_step_1.jl
