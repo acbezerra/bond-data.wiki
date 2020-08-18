@@ -32,6 +32,8 @@ bond-data
 | --- | --- | --- | --- | --- | --- | --- |
 | trd_exctn_yr | Int64 | trade execution year | trace_clean_step_1 | trace_preprocesser | TRACE | trd_exctn_dt |
 | trd_exctn_mo | Int64 | trade execution month | trace_clean_step_1 | trace_preprocesser | TRACE | trd_exctn_dt |
+| rpt_side_cpcty | Categorical | Reporting side capacity, whether buyer (B) or seller (S) | trace_filter | filter_agency_trades | TRACE | buy_cpcty_cd sell_cpcty_cd |
+
 
 # Parallelization
 Scripts that must be run once for every quarterly file can be parallelized. 
@@ -68,3 +70,13 @@ Script: trace_clean_step_2.jl
 Script: trace_clean_step_3.jl
 
 Parallel jobs: see [Parallelization](#parallelization)
+
+## TRACE Filter
+1. Loads processed quarterly files;
+2. Optionally removes the following types of reports:
+   1. Non-commissioned agency trades (default: no)
+   2. Trades executed on an when-issued basis;
+   3. Trades executed under special conditions;
+   4. Reports where the price is a weighted-average price;
+   5. AGU/Locked-in trades;
+   6. Trades of non-corporate securities.
