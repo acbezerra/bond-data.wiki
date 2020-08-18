@@ -81,6 +81,7 @@ For each processed quarterly file:
    4. Reports where the price is a weighted-average price;
    5. AGU/Locked-in trades;
    6. Trades of non-corporate securities.
+3. Saves filtered dataframes in `./data/TRACE/filtered/` dir.
 
 Script: trace_filter.jl
 
