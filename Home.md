@@ -28,8 +28,8 @@ bond-data
 - TRACE data is cleaned in 3 steps, adapted from (REFERENCE)
 
 # Variables
-|Source | Variable | Type | Inputs |
+| Variable | Type | Source | Inputs |
 | --- | --- | --- | --- |
-| TRACE | trd_exctn_yr | Int64 | trd_exctn_dt |
+| trd_exctn_yr | Int64 | TRACE | trd_exctn_dt |
 
 ## Step 1 - trace_clean_step_1.jl
