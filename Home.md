@@ -2,11 +2,7 @@ Welcome to the bond-data wiki!
 
 - [Repo Structure](Repo-Structure)
 - [List of Variables created in the analysis](List-of-Variables)
-
-# Parallelization
-Scripts that must be run once for every quarterly file can be parallelized. 
-- The correspoding shell scripts will add the jobs to the queue on a cluster system.
-- User must adjust the number of virtual processors and amount of memory required per node to match the system's capabilities.
+- [A note on parallelization](Parallelization)
 
 # TRACE Data
 - Raw files are quarterly files stored in ./data/TRACE/raw
@@ -19,7 +15,7 @@ Scripts that must be run once for every quarterly file can be parallelized.
 
 Script: trace_clean_step_1.jl
 
-Parallel jobs: see [Parallelization](#parallelization)
+Parallel jobs: see [Parallelization](Parallelization)
 
 ## TRACE Cleanup - Step 2
 Done to ensure cancellations and reversals reported in subsequent quarters can be matched.
