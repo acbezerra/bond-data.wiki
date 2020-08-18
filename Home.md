@@ -35,7 +35,7 @@ bond-data
 | rpt_side_cpcty | String (Categorical) | Reporting side capacity, whether buyer (B) or seller (S) | trace_filter | filter_agency_trades | TRACE | buy_cpcty_cd sell_cpcty_cd |
 | trd_exctn_date | Date | trade execution date | trace_filter | filter_days_to_settlement | TRACE | trd_exctn_dt |
 | stlmnt_date | Date | trade execution date | trace_filter | filter_days_to_settlement | TRACE | stlmnt_dt |
-| rating_date | Date | date rating was issued | merge_trace_mergent | get_mergent_fisd_df | MERGENT | RATING_DATE |
+| rating_date | Date | date when rating was issued | merge_trace_mergent | get_mergent_fisd_df | MERGENT | RATING_DATE |
 
 # Parallelization
 Scripts that must be run once for every quarterly file can be parallelized. 
