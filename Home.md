@@ -41,12 +41,14 @@ bond-data
 ## TRACE Cleanup - Step 1
 Script: trace_clean_step_1.jl
 1. Deletes TRACE transaction records with missing cusips;
-2. Splits data files into cancelled, reversed and original trade records dataframes by year/quarter.
+2. Splits data files into cancelled, reversed and original trade records dataframes by year/quarter;
+3. Saves files to ./data/TRACE/pre-processed/ dir.
 
 ## TRACE Cleanup - Step 2
 Script: trace_clean_step_2.jl
 
 Done to ensure cancellations and reversals reported in subsequent quarters can be matched.
-- Loads quarterly files produced in the TRACE Cleanup Step 1;
-- Groups the quarterly records of cancelled and reversed trades by year;
-- Saves cancelled and reversed dataframes' yearly files.
+1. Loads quarterly files produced in the TRACE Cleanup Step 1;
+2. Groups the quarterly records of cancelled and reversed trades by year;
+3. Saves cancelled and reversed dataframes' yearly files in ./data/TRACE/pre-processed/ dir.
+
