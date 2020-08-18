@@ -39,16 +39,29 @@ bond-data
 - TRACE data is cleaned in 3 steps, adapted from (REFERENCE)
 
 ## TRACE Cleanup - Step 1
-Script: trace_clean_step_1.jl
 1. Deletes TRACE transaction records with missing cusips;
 2. Splits data files into cancelled, reversed and original trade records dataframes by year/quarter;
 3. Saves files to ./data/TRACE/pre-processed/ dir.
 
-## TRACE Cleanup - Step 2
-Script: trace_clean_step_2.jl
+Script: trace_clean_step_1.jl
+- The script must be run once for every raw quarterly file. 
+- This is automated by the trace_clean_step_1.sh, which will add the jobs to the queue on a cluster system.
+  - Allows for parallelization;
+  - User must adjust the number of virtual processors and amount of memory required per node to match the system's capabilities.
 
+## TRACE Cleanup - Step 2
 Done to ensure cancellations and reversals reported in subsequent quarters can be matched.
 1. Loads quarterly files produced in the TRACE Cleanup Step 1;
 2. Groups the quarterly records of cancelled and reversed trades by year;
 3. Saves cancelled and reversed dataframes' yearly files in ./data/TRACE/pre-processed/ dir.
 
+Script: trace_clean_step_2.jl
+
+## TRACE Cleanup - Step 3
+
+
+Script: trace_clean_step_3.jl
+- The script must be run once for every raw quarterly file. 
+- This is automated by the trace_clean_step_3.sh, which will add the jobs to the queue on a cluster system.
+  - Allows for parallelization;
+  - User must adjust the number of virtual processors and amount of memory required per node to match the system's capabilities.
