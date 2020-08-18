@@ -42,7 +42,6 @@ Script: trace_clean_step_1.jl
 Script: trace_clean_step_2.jl
 
 Done to ensure cancellations and reversals reported in subsequent quarters can be matched.
-
-- This step groups the quarterly records by year for the cancelled, reversed and original dataframes described in the TRACE Cleanup Step 1;
-- Saves yearly files for all three dataframes.
-
+- Loads quarterly files produced in the TRACE Cleanup Step 1;
+- Groups the quarterly records of cancelled and reversed trades by year;
+- Saves cancelled and reversed dataframes' yearly files.
