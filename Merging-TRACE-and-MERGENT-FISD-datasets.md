@@ -1,6 +1,6 @@
 For each quarter in the TRACE dataset:
 
-# Merge the Bond Issue and Ratings datasets from MERGENT FISD
+## Merge the Bond Issue and Ratings datasets from MERGENT FISD
 1. Loads the MERGENT Bond Issue dataset in `./data/MERGENT` dir.;
     - Removes non-perpetual bonds with missing maturity date;
     - Removes bonds with maturity prior to 2011-12-31.
@@ -13,9 +13,9 @@ For each quarter in the TRACE dataset:
     - \# unique CUSIPs before and after filtering ratings;
     - \% observations with missing rating type data.
 
-# Merge TRACE and Mergent dataframes
+## Merge TRACE and Mergent dataframes
 
-## Step 1 - Create Index 
+### Step 1 - Create Index 
 1. Loads the filtered TRACE dataframes;
 2. Constructs index of matches:
     1. Works with subsets of the dataframes:
@@ -25,12 +25,12 @@ For each quarter in the TRACE dataset:
     3. For each cusip and trade execution date, keeps only the most recent rating date;
         - When there is more than one rating type per rating date (Moody's and S&P), keeps only the Moody's rating.
 
-## Step 2 - Run diagnostics
+### Step 2 - Run diagnostics
 1. Computes merge stats:
     - TRACE/MERGENT matched CUSIPs ratio;
     - Conditional success rate: conditional on the initial matching by cusip, computes the share of (cusip, trade_exctn_date) pairs for which rating data are avaiable.
 
-## Step 3 - Merge TRACE and MERGENT Datasets
+### Step 3 - Merge TRACE and MERGENT Datasets
 1. Merges index with trace dataframe on `CUSIP` and `trade execution date`;
 2. Merges the resulting dataframe with the MERGENT dataframe on `CUSIP`, `rating date` and `rating type`;
 3. Classifies bonds as IG or HY.
