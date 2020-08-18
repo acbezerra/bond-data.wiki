@@ -7,10 +7,10 @@ bond-data
 │   ├── MERGED
 │   ├── MERGENT
 │   └── TRACE
-│   │   ├── filtered
-│   │   ├── pre-processed
-│   │   ├── processed
-│   │   └── raw
+│       ├── filtered
+│       ├── pre-processed
+│       ├── processed
+│       └── raw
 ├── data-scripts
 │   ├── merge_trace_mergent.jl
 │   ├── merge_trace_mergent.sh
