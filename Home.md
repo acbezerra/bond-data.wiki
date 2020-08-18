@@ -23,16 +23,26 @@ bond-data
 ├── module_loader.sh
 └── corp_bond_data.jl
 ```
-# TRACE Data
-- Raw files are quarterly files stored in ./data/TRACE
-- TRACE data is cleaned in 3 steps, adapted from (REFERENCE)
-
 # Variables
 | name | type | description | script | function | source | inputs |
 | --- | --- | --- | --- | --- | --- | --- |
 | trd_exctn_yr | Int64 | trade execution year | trace_clean_step_1 | trace_preprocesser | TRACE | trd_exctn_dt |
 | trd_exctn_mo | Int64 | trade execution month | trace_clean_step_1 | trace_preprocesser | TRACE | trd_exctn_dt |
 
-## Step 1 - trace_clean_step_1.jl
+# TRACE Data
+- Raw files are quarterly files stored in ./data/TRACE
+- TRACE data is cleaned in 3 steps, adapted from (REFERENCE)
+
+## TRACE Cleanup - Step 1
+Script: trace_clean_step_1.jl
 1. Deletes TRACE transaction records with missing cusips;
 2. Splits data files into cancelled, reversed and original trade records dataframes by year/quarter.
+
+## TRACE Cleanup - Step 2
+Script: trace_clean_step_2.jl
+
+Done to ensure cancellations and reversals reported in subsequent quarters can be matched.
+
+- This step groups the quarterly records by year for the cancelled, reversed and original dataframes described in the TRACE Cleanup Step 1;
+- Saves yearly files for all three dataframes.
+
