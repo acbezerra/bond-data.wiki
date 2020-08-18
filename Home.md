@@ -72,12 +72,16 @@ Script: trace_clean_step_3.jl
 Parallel jobs: see [Parallelization](#parallelization)
 
 ## TRACE Filter
-1. Loads processed quarterly files;
-2. Removes the buyer-side reports of interdealer trades (avoids double-counting);
-3. Optionally removes the following types of reports:
+For each processed quarterly file:
+1. Removes the buyer-side reports of interdealer trades (avoids double-counting);
+2. Optionally removes the following types of reports:
    1. Non-commissioned agency trades (default: no)
    2. Trades executed on an when-issued basis;
    3. Trades executed under special conditions;
    4. Reports where the price is a weighted-average price;
    5. AGU/Locked-in trades;
    6. Trades of non-corporate securities.
+
+Script: trace_filter.jl
+
+Parallel jobs: see [Parallelization](#parallelization)
