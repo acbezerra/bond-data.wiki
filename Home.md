@@ -97,10 +97,10 @@ Parallel jobs: see [Parallelization](#parallelization)
 For each quarter in the TRACE dataset:
 
 ## Merge the Bond Issue and Ratings datasets from MERGENT FISD
-1. Loads the MERGENT Bond Issue dataset;
+1. Loads the MERGENT Bond Issue dataset in `./data/MERGENT` dir.;
     - Removes non-perpetual bonds with missing maturity date;
     - Removes bonds with maturity prior to 2011-12-31.
-2. Loads the MERGENT Ratings dataset;
+2. Loads the MERGENT Ratings dataset in `./data/MERGENT` dir.;
     - Optionally, keeps only the entries with a rating from Moody's or S&P; (default: yes)
 3. Merges the Ratings and Bond Issue dataframes by matching entries on the "BOND_ID" variable;
     - Optionally, computes the rate of success. (default: yes)
@@ -127,9 +127,11 @@ For each quarter in the TRACE dataset:
     - Conditional success rate: conditional on the initial matching by cusip, computes the share of (cusip, trade_exctn_date) pairs for which rating data are avaiable.
 
 ### Step 3 - Merge TRACE and MERGENT Datasets
-1. Merges index with trace dataframe on cusip and trade execution date;
-2. Merges the resulting dataframe with the MERGENT dataframe on CUSIP, rating date and rating type
+1. Merges index with trace dataframe on `CUSIP` and `trade execution date`;
+2. Merges the resulting dataframe with the MERGENT dataframe on `CUSIP`, `rating date` and `rating type`;
 3. Classifies bonds as IG or HY.
+4. Saves merged quarterly dataframes in `./data/MERGED/` dir.
+
 
 Script: merge_trace_mergent.jl
 
