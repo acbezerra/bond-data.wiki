@@ -73,15 +73,18 @@ Parallel jobs: see [Parallelization](#parallelization)
 
 ## TRACE Filter
 For each processed quarterly file:
-1. Removes the buyer-side reports of interdealer trades (avoids double-counting);
-2. Optionally removes the following types of reports:
-   1. Non-commissioned agency trades (default: no)
-   2. Trades executed on an when-issued basis;
-   3. Trades executed under special conditions;
-   4. Reports where the price is a weighted-average price;
-   5. AGU/Locked-in trades;
-   6. Trades of non-corporate securities.
-3. Saves filtered dataframes in `./data/TRACE/filtered/` dir.
+1. Optionally removes non-commissioned agency trades. (default: no)
+2. Removes the buyer-side reports of interdealer trades (avoids double-counting);
+3. Optionally removes the following types of reports (default: yes):
+   1. Trades executed on an when-issued basis;
+   2. Trades executed under special conditions;
+   3. Reports where the price is a weighted-average price;
+   4. AGU/Locked-in trades;
+   5. Trades of non-corporate securities.
+4. Removes reports of trades with non-standard period of settlement:
+   - Approximately 97% of the trades were settled within 5/6 days from execution in 2013;
+   - Script removes all reports of trades with a period of settlement greater than 6 days.
+5. Saves filtered dataframes in `./data/TRACE/filtered/` dir.
 
 Script: trace_filter.jl
 
