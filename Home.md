@@ -34,6 +34,11 @@ bond-data
 | trd_exctn_yr | Int64 | trade execution year | trace_clean_step_1 | trace_preprocesser | TRACE | trd_exctn_dt |
 | trd_exctn_mo | Int64 | trade execution month | trace_clean_step_1 | trace_preprocesser | TRACE | trd_exctn_dt |
 
+# Parallelization
+Scripts that must be run once for every quarterly file can be parallelized. 
+- The correspoding shell scripts will add the jobs to the queue on a cluster system.
+- User must adjust the number of virtual processors and amount of memory required per node to match the system's capabilities.
+
 # TRACE Data
 - Raw files are quarterly files stored in ./data/TRACE/raw
 - TRACE data is cleaned in 3 steps, adapted from (REFERENCE)
@@ -44,10 +49,6 @@ bond-data
 3. Saves files to ./data/TRACE/pre-processed/ dir.
 
 Script: trace_clean_step_1.jl
-- The script must be run once for every raw quarterly file. 
-- This is automated by the trace_clean_step_1.sh, which will add the jobs to the queue on a cluster system.
-  - Allows for parallelization;
-  - User must adjust the number of virtual processors and amount of memory required per node to match the system's capabilities.
 
 ## TRACE Cleanup - Step 2
 Done to ensure cancellations and reversals reported in subsequent quarters can be matched.
@@ -61,7 +62,3 @@ Script: trace_clean_step_2.jl
 
 
 Script: trace_clean_step_3.jl
-- The script must be run once for every raw quarterly file. 
-- This is automated by the trace_clean_step_3.sh, which will add the jobs to the queue on a cluster system.
-  - Allows for parallelization;
-  - User must adjust the number of virtual processors and amount of memory required per node to match the system's capabilities.
