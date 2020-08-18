@@ -28,8 +28,9 @@ bond-data
 - TRACE data is cleaned in 3 steps, adapted from (REFERENCE)
 
 # Variables
-| Variable | Type | script | function | Source | Inputs |
-| --- | --- | --- | --- | --- | --- |
-| trd_exctn_yr | Int64 | trace_clean_step_1 | trace_preprocesser | TRACE | trd_exctn_dt |
+| Variable | Type | Description | script | function | Source | Inputs |
+| --- | --- | --- | --- | --- | --- | --- |
+| trd_exctn_yr | Int64 | trade execution year | trace_clean_step_1 | trace_preprocesser | TRACE | trd_exctn_dt |
+| trd_exctn_mo | Int64 | trade execution month | trace_clean_step_1 | trace_preprocesser | TRACE | trd_exctn_dt |
 
 ## Step 1 - trace_clean_step_1.jl
