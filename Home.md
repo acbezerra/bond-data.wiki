@@ -1,7 +1,7 @@
 Welcome to the bond-data wiki!
 
-- [Repo Structure](Repo-Structure)
-- [List of Variables created in the analysis](List-of-Variables)
+- [Repo structure](Repo-Structure)
+- [List of variables created in the analysis](List-of-Variables)
 - [A note on parallelization](Parallelization)
 
 # TRACE Data
