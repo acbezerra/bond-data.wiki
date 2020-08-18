@@ -48,6 +48,7 @@ Scripts that must be run once for every quarterly file can be parallelized.
 3. Saves files to ./data/TRACE/pre-processed/ dir.
 
 Script: trace_clean_step_1.jl
+
 Parallel jobs: see [Parallelization section](#parallelization)
 
 ## TRACE Cleanup - Step 2
