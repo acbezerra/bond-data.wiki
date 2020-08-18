@@ -73,7 +73,8 @@ Parallel jobs: see [Parallelization](#parallelization)
 
 ## TRACE Filter
 1. Loads processed quarterly files;
-2. Optionally removes the following types of reports:
+2. Removes the buyer-side reports of interdealer trades (avoids double-counting);
+3. Optionally removes the following types of reports:
    1. Non-commissioned agency trades (default: no)
    2. Trades executed on an when-issued basis;
    3. Trades executed under special conditions;
