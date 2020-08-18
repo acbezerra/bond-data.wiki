@@ -35,7 +35,7 @@ bond-data
 | trd_exctn_mo | Int64 | trade execution month | trace_clean_step_1 | trace_preprocesser | TRACE | trd_exctn_dt |
 
 # TRACE Data
-- Raw files are quarterly files stored in ./data/TRACE
+- Raw files are quarterly files stored in ./data/TRACE/raw
 - TRACE data is cleaned in 3 steps, adapted from (REFERENCE)
 
 ## TRACE Cleanup - Step 1
