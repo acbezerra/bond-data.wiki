@@ -10,8 +10,7 @@ bond-data
 │   │   ├── filtered
 │   │   ├── pre-processed
 │   │   ├── processed
-│   │   ├── raw
-│   │   └── zip-files
+│   │   └── raw
 ├── data-scripts
 │   ├── merge_trace_mergent.jl
 │   ├── merge_trace_mergent.sh
