@@ -34,3 +34,5 @@ bond-data
 | trd_exctn_mo | Int64 | trade execution month | trace_clean_step_1 | trace_preprocesser | TRACE | trd_exctn_dt |
 
 ## Step 1 - trace_clean_step_1.jl
+1. Deletes TRACE transaction records with missing cusips;
+2. Splits data files into cancelled, reversed and original trade records dataframes by year/quarter.
