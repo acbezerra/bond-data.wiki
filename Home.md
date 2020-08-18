@@ -1,6 +1,6 @@
 Welcome to the bond-data wiki!
 
-- [Repo Structure](./#repo-structure)
+- [Repo Structure](repo-structure.md)
 
 # 
 # Variables
