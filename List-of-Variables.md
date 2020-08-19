@@ -14,3 +14,11 @@ Below is a list of variables created in the analysis.
 | trd_exctn_date | Date | trade execution date | trace_filter | filter_days_to_settlement | TRACE | trd_exctn_dt |
 | stlmnt_date | Date | trade execution date | trace_filter | filter_days_to_settlement | TRACE | stlmnt_dt |
 | rating_date | Date | date when rating was issued | merge_trace_mergent | get_mergent_fisd_df | MERGENT | RATING_DATE |
+| issuance_date | Date | issuance date | merge_trace_mergent | compute_age_ttm | MERGENT | OFFERING_DATE |
+| maturity_date | Date | maturity date | merge_trace_mergent | compute_age_ttm | MERGENT | MATURITY |
+
+## Bond Characteristics
+| name | type | description | script | function | source | inputs |
+| --- | --- | --- | --- | --- | --- | --- |
+| age | Date | age as of trd execution date | merge_trace_mergent | compute_age_ttm | MERGED | issuance_date trd_exctn_date  |
+| age | Date | ttm as of trd execution date | merge_trace_mergent | compute_age_ttm | MERGED | trd_exctn_date maturity_date |
