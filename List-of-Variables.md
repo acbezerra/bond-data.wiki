@@ -20,10 +20,10 @@ Below is a list of variables created in the analysis.
  volg3 | Bool | trade size in `[1M, 5M)`   | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt
  volg4 | Bool | trade size in `[5M, 10M)`  | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt
  volg5 | Bool | trade size in `[10M, 25M)` | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt
- volg6 | Bool | trade size `>= 25M       ` | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt
+ volg6 | Bool | trade size `>= 25M`        | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt
 
 ## Bond Characteristics
-| name | type | description | script | function | source | inputs |
+| name | type | description&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | script | function | source | inputs |
 | --- | --- | --- | --- | --- | --- | --- |
 | ig | Bool | indicator variable: equals 1 when bond is rated IG | merge_trace_mergent | ig_classifier | MERGENT | RATING RATING_TYPE |
 | age | Float64 | age as of trd execution date | merge_trace_mergent | compute_age_ttm | MERGED | issuance_date trd_exctn_date |
