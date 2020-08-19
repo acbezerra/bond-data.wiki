@@ -12,7 +12,7 @@ Below is a list of variables created in the analysis.
 | maturity_date | Date | maturity date | merge_trace_mergent | compute_age_ttm | MERGENT | MATURITY |
 
 ## Trades Characteristics
-| name | type | <div style="width:2090px">description</div>  | script | function | source | inputs |
+| name | type | description<img width=2000/>  | script | function | source | inputs |
 | --- | --- | --- | --- | --- | --- | --- |
 | rpt_side_cpcty | String (Categorical) | Reporting side capacity, whether buyer (B) or seller (S) | trace_filter | filter_agency_trades | TRACE | buy_cpcty_cd sell_cpcty_cd |
 | volg1 | Bool | trade size in `[0, 100k)` | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt |
