@@ -20,7 +20,8 @@ bond-data
 │   └── trace_filter.sh
 ├── module
 │   ├── data_module.jl
-│   └── trace_mergent_cols.jl
+│   ├── mergent_inputs.jl
+│   └── trace_inputs.jl
 ├── module_loader.sh
 └── corp_bond_data.jl
 ```
