@@ -12,15 +12,15 @@ Below is a list of variables created in the analysis.
  maturity_date  | Date  | maturity date               | merge_trace_mergent | compute_age_ttm           | MERGENT | MATURITY
 
 ## Trades Characteristics
- name | type | description<img width=2000/> | script | function | source | inputs
- --- | --- | :---: | --- | --- | --- | ---
+ name | type | description | script | function | source | inputs
+ --- | --- | --- | --- | --- | --- | ---
  rpt_side_cpcty | String (Categorical) | Reporting side capacity, whether buyer (B) or seller (S) | trace_filter | filter_agency_trades | TRACE | buy_cpcty_cd sell_cpcty_cd
- volg1 | Bool | trade size in `[0, 100k)` | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt
+ volg1 | Bool | trade size in `[0, 100k)`  | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt
  volg2 | Bool | trade size in `[100k, 1M)` | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt
- volg3 | Bool | trade size in `[1M, 5M)` | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt
- volg4 | Bool | trade size in `[5M, 10M)` | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt
+ volg3 | Bool | trade size in `[1M, 5M)`   | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt
+ volg4 | Bool | trade size in `[5M, 10M)`  | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt
  volg5 | Bool | trade size in `[10M, 25M)` | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt
- volg6 | Bool | trade size `>= 25M` | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt
+ volg6 | Bool | trade size `>= 25M       ` | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt
 
 ## Bond Characteristics
 | name | type | description | script | function | source | inputs |
