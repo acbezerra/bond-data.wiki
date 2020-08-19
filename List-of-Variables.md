@@ -12,7 +12,7 @@ Below is a list of variables created in the analysis.
  maturity_date  | Date  | maturity date               | merge_trace_mergent | compute_age_ttm           | MERGENT | MATURITY
 
 ## Trades Characteristics
- name | type | description | script | function | source | inputs
+ name | type | description&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | script | function | source | inputs
  --- | --- | --- | --- | --- | --- | ---
  rpt_side_cpcty | String (Categorical) | Reporting side capacity, whether buyer (B) or seller (S) | trace_filter | filter_agency_trades | TRACE | buy_cpcty_cd sell_cpcty_cd
  volg1 | Bool | trade size in `[0, 100k)`  | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt
@@ -23,7 +23,7 @@ Below is a list of variables created in the analysis.
  volg6 | Bool | trade size `>= 25M`        | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt
 
 ## Bond Characteristics
-| name | type | description&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | script | function | source | inputs |
+| name | type | description | script | function | source | inputs |
 | --- | --- | --- | --- | --- | --- | --- |
 | ig | Bool | indicator variable: equals 1 when bond is rated IG | merge_trace_mergent | ig_classifier | MERGENT | RATING RATING_TYPE |
 | age | Float64 | age as of trd execution date | merge_trace_mergent | compute_age_ttm | MERGED | issuance_date trd_exctn_date |
