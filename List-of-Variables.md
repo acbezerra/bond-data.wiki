@@ -6,7 +6,7 @@ Below is a list of variables created in the analysis.
 | ig | Bool | indicator variable: equals 1 when bond is rated IG | merge_trace_mergent | ig_classifier | MERGENT | RATING RATING_TYPE |
 
 ## Trades
-| name | type | <div style="width:290px">description</div>  | script | function | source | inputs |
+| name | type | <div style="width:590px">description</div>  | script | function | source | inputs |
 | --- | --- | --- | --- | --- | --- | --- |
 | rpt_side_cpcty | String (Categorical) | Reporting side capacity, whether buyer (B) or seller (S) | trace_filter | filter_agency_trades | TRACE | buy_cpcty_cd sell_cpcty_cd |
 | volg1 | Bool | trade size in `[0, 100k)` | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt |
