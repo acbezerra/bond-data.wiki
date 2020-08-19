@@ -7,7 +7,7 @@ Below is a list of variables created in the analysis.
 
 ## Trades
 | name | type | description | script | function | source | inputs |
-| --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- &nbsp; &nbsp; | --- | --- | --- | --- |
 | rpt_side_cpcty | String (Categorical) | Reporting side capacity, whether buyer (B) or seller (S) | trace_filter | filter_agency_trades | TRACE | buy_cpcty_cd sell_cpcty_cd |
 | volg1 | Bool | trade size in `[0, 100k)` | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt |
 | volg2 | Bool | trade size in [100k, 1M) | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt |
