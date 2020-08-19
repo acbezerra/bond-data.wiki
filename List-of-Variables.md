@@ -6,12 +6,6 @@ Below is a list of variables created in the analysis.
 | ig | Bool | indicator variable: equals 1 when bond is rated IG | merge_trace_mergent | ig_classifier | MERGENT | RATING RATING_TYPE |
 
 ## Trades
-# Group 1: 0-100k
-# Group 2: 100k-1M
-# Group 3: 1M-5M
-# Group 4: 5M-10M
-# Group 5: 10M-25M
-# Group 6: 25M+
 | name | type | description | script | function | source | inputs |
 | --- | --- | --- | --- | --- | --- | --- |
 | rpt_side_cpcty | String (Categorical) | Reporting side capacity, whether buyer (B) or seller (S) | trace_filter | filter_agency_trades | TRACE | buy_cpcty_cd sell_cpcty_cd |
