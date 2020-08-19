@@ -21,4 +21,4 @@ Below is a list of variables created in the analysis.
 | name | type | description | script | function | source | inputs |
 | --- | --- | --- | --- | --- | --- | --- |
 | age | Date | age as of trd execution date | merge_trace_mergent | compute_age_ttm | MERGED | issuance_date trd_exctn_date  |
-| age | Date | ttm as of trd execution date | merge_trace_mergent | compute_age_ttm | MERGED | trd_exctn_date maturity_date |
+| ttm | Date | ttm as of trd execution date | merge_trace_mergent | compute_age_ttm | MERGED | trd_exctn_date maturity_date |
