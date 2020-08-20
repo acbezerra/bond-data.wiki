@@ -13,5 +13,5 @@
 
 ## Filtering the DataFrame
 1. Drops columns not used in the analysis;
-2. Parses variables listed in (MERGENT-variables-converted-to-Boolean) to boolean;
+2. Parses variables listed in [MERGENT variables converted to Boolean](MERGENT-variables-converted-to-Boolean) to boolean;
 3. Saves filtered dataframe in `./data/MERGENT` dir.
