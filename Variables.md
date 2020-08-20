@@ -1,5 +1,5 @@
-## MERGENT variables converted to boolean
-See: 
+## MERGENT variables
+See: [MERGENT variables converted to Boolean](#MERGENT-variables-converted-to-Boolean)
 
 ## Variables created in the analysis
 
