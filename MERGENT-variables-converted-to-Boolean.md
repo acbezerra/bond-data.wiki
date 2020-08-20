@@ -23,7 +23,6 @@
 | ECONOMIC_COV_DEF               | Bool |             | mergent_filter.jl | bool_converter | MERGENT | ECONOMIC_COV_DEF               |
 | ASSET_SALE_CLAUSE              | Bool |             | mergent_filter.jl | bool_converter | MERGENT | ASSET_SALE_CLAUSE              |
 
-
 ## CONVERTIBLE
 | name                   | type | description | script            | function       | source  | inputs                 |
 |------------------------|------|-------------|-------------------|----------------|---------|------------------------|
@@ -35,24 +34,22 @@
 | PERCS                  | Bool |             | mergent_filter.jl | bool_converter | MERGENT | PERCS                  |
 | CONVERT_ON_CALL        | Bool |             | mergent_filter.jl | bool_converter | MERGENT | CONVERT_ON_CALL         |
 
-
 ## COUPON INFO
 | name        | type | description | script            | function       | source  | inputs      |
 |-------------|------|-------------|-------------------|----------------|---------|-------------|
 | PAY_IN_KIND | Bool |             | mergent_filter.jl | bool_converter | MERGENT | PAY_IN_KIND |
 
-
 ## ISSUE
 | name                | type | description | script            | function       | source  | inputs              |
 |---------------------|------|-------------|-------------------|----------------|---------|---------------------|
-| MATURITY            | Bool |             | mergent_filter.jl | bool_converter | MERGENT | DILUTION_PROTECTION |
-| SECURITY_PLEDGE     | Bool |             | mergent_filter.jl | bool_converter | MERGENT | SECURITY_PLEDGE     |
 | ENHANCEMENT         | Bool |             | mergent_filter.jl | bool_converter | MERGENT | ENHANCEMENT         |
 | CONVERTIBLE         | Bool |             | mergent_filter.jl | bool_converter | MERGENT | CONVERTIBLE         |
 | ASSET_BACKED        | Bool |             | mergent_filter.jl | bool_converter | MERGENT | ASSET_BACKED        |
+| RULE_415_REG        | Bool |             | mergent_filter.jl | bool_converter | MERGENT | RULE_415_REG        |
 | RULE_144A           | Bool |             | mergent_filter.jl | bool_converter | MERGENT | RULE_144A           |
 | COVENANTS           | Bool |             | mergent_filter.jl | bool_converter | MERGENT | COVENANTS           |
-| DEFEASANCE_TYPE     | Bool |             | mergent_filter.jl | bool_converter | MERGENT | DEFEASANCE_TYPE     |
+| DEFEASED            | Bool |             | mergent_filter.jl | bool_converter | MERGENT | DEFEASED            |
+| DEFAULTED           | Bool |             | mergent_filter.jl | bool_converter | MERGENT | DEFAULTED           |
 | REDEEMABLE          | Bool |             | mergent_filter.jl | bool_converter | MERGENT | REDEEMABLE          |
 | REFUND_PROTECTION   | Bool |             | mergent_filter.jl | bool_converter | MERGENT | REFUND_PROTECTION   |
 | PUTABLE             | Bool |             | mergent_filter.jl | bool_converter | MERGENT | PUTABLE             |
@@ -98,7 +95,6 @@
 ## SUBS RESTRICTIVE
 | name                           | type | description | script            | function       | source  | inputs                         |
 |--------------------------------|------|-------------|-------------------|----------------|---------|--------------------------------|
-| COVENANT                       | Bool |             | mergent_filter.jl | bool_converter | MERGENT | COVENANT                       |
 | DIVIDENDS_RELATED_PAYMENTS_SUB | Bool |             | mergent_filter.jl | bool_converter | MERGENT | DIVIDENDS_RELATED_PAYMENTS_SUB |
 | BORROWING_RESTRICTED           | Bool |             | mergent_filter.jl | bool_converter | MERGENT | BORROWING_RESTRICTED           |
 | FUNDED_DEBT_SUB                | Bool |             | mergent_filter.jl | bool_converter | MERGENT | FUNDED_DEBT_SUB                |
@@ -112,4 +108,3 @@
 | SALES_LEASEBACK_SUB            | Bool |             | mergent_filter.jl | bool_converter | MERGENT | SALES_LEASEBACK_SUB            |
 | LIENS_SUB                      | Bool |             | mergent_filter.jl | bool_converter | MERGENT | LIENS_SUB                      |
 | FIXED_CHARGE_COVERAGE_SUB      | Bool |             | mergent_filter.jl | bool_converter | MERGENT | FIXED_CHARGE_COVERAGE_SUB      |
-| LEVERAGE_TEST_SUB              | Bool |             | mergent_filter.jl | bool_converter | MERGENT | LEVERAGE_TEST_SUB              |
