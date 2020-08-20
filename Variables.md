@@ -1,6 +1,9 @@
-Below is a list of variables created in the analysis.
+## MERGENT variables converted to boolean
+See: 
 
-## Dates
+## Variables created in the analysis
+
+### Dates
  name           | type  | description                 | script              | function                  | source  | inputs 
  -------------- | ----- | --------------------------- | ------------------- | ------------------------- | ------- | ------------
  trd_exctn_yr   | Int64 | trade execution year        | trace_clean_step_1  | trace_preprocesser        | TRACE   | trd_exctn_dt
@@ -11,7 +14,7 @@ Below is a list of variables created in the analysis.
  issuance_date  | Date  | issuance date               | merge_trace_mergent | compute_age_ttm           | MERGENT | OFFERING_DATE
  maturity_date  | Date  | maturity date               | merge_trace_mergent | compute_age_ttm           | MERGENT | MATURITY
 
-## Trades Characteristics
+### Trades Characteristics
  name | type | description&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | script | function | source | inputs
  --- | --- | --- | --- | --- | --- | ---
  rpt_side_cpcty | String (Categorical) | Reporting side capacity, whether buyer (B) or seller (S) | trace_filter | filter_agency_trades | TRACE | buy_cpcty_cd sell_cpcty_cd
@@ -22,7 +25,7 @@ Below is a list of variables created in the analysis.
  volg5 | Bool | trade size in `[10M, 25M)` | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt
  volg6 | Bool | trade size `>= 25M`        | merge_trace_mergent | compute_trade_size_cats | TRACE | entrd_vol_qt
 
-## Bond Characteristics
+### Bond Characteristics
 | name | type | description | script | function | source | inputs |
 | --- | --- | --- | --- | --- | --- | --- |
 | ig | Bool | indicator variable: equals 1 when bond is rated IG | merge_trace_mergent | ig_classifier | MERGENT | RATING RATING_TYPE |
