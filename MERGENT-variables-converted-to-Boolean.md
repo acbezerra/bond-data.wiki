@@ -1,4 +1,4 @@
-# BOND PROTECTIVE Table
+## BOND PROTECTIVE Table
 | name                           | type | description | script            | function       | source  | inputs                         |
 |--------------------------------|------|-------------|-------------------|----------------|---------|--------------------------------|
 | NEGATIVE_PLEDGE_COVENANT       | Bool |             | mergent_filter.jl | bool_converter | MERGENT | NEGATIVE_PLEDGE_COVENANT       |
@@ -13,4 +13,15 @@
 | AFTER_ACQUIRED_PROPERTY_CLAUSE | Bool |             | mergent_filter.jl | bool_converter | MERGENT | AFTER_ACQUIRED_PROPERTY_CLAUSE |
 | ECONOMIC_COV_DEF               | Bool |             | mergent_filter.jl | bool_converter | MERGENT | ECONOMIC_COV_DEF               |
 | ASSET_SALE_CLAUSE              | Bool |             | mergent_filter.jl | bool_converter | MERGENT | ASSET_SALE_CLAUSE              |
+
+## CONVERTIBLE Table
+| name                   | type | description | script            | function       | source  | inputs                 |
+|------------------------|------|-------------|-------------------|----------------|---------|------------------------|
+| DILUTION_PROTECTION    | Bool |             | mergent_filter.jl | bool_converter | MERGENT | DILUTION_PROTECTION    |
+| CONV_REDEMP_EXCEPTION  | Bool |             | mergent_filter.jl | bool_converter | MERGENT | CONV_REDEMP_EXCEPTION  |
+| CONDITIONAL_CONV_TERMS | Bool |             | mergent_filter.jl | bool_converter | MERGENT | CONDITIONAL_CONV_TERMS |
+| SOFT_CALL_MAKE_WHOLE   | Bool |             | mergent_filter.jl | bool_converter | MERGENT | SOFT_CALL_MAKE_WHOLE   |
+| PEPS                   | Bool |             | mergent_filter.jl | bool_converter | MERGENT | PEPS                   |
+| PERCS                  | Bool |             | mergent_filter.jl | bool_converter | MERGENT | PERCS                  |
+| CONVERT_ON_CAL         | Bool |             | mergent_filter.jl | bool_converter | MERGENT | CONVERT_ON_CAL         |
 
