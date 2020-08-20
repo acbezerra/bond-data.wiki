@@ -1,9 +1,7 @@
 For each quarter in the TRACE dataset:
 
-## Merge TRACE and Mergent dataframes
-
 ### Step 1 - Create Index 
-1. Loads the filtered TRACE dataframes;
+1. Loads the filtered TRACE and MERGENT dataframes;
 2. Constructs index of matches:
     1. Works with subsets of the dataframes:
         - From TRACE: `cusip_id`, `trd_exctn_date`
