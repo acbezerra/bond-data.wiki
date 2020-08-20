@@ -1,3 +1,6 @@
+- [Bond Protective](#bond-protective-table)
+- [Convertible](#convertible-table)
+
 ## BOND PROTECTIVE Table
 | name                           | type | description | script            | function       | source  | inputs                         |
 |--------------------------------|------|-------------|-------------------|----------------|---------|--------------------------------|
