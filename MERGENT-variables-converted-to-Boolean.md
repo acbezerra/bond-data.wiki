@@ -1,4 +1,4 @@
-- [Bond Protective](#bond-protective)
+- [Bondholder Protective](#bondholder-protective)
 - [Convertible](#convertible)
 - [Coupon Info](#coupon-info)
 - [Issue](#issue)
@@ -7,7 +7,7 @@
 - [Rating](#rating)
 - [Subs Restrictive](#subs-restrictive)
 
-## BOND PROTECTIVE
+## BONDHOLDER PROTECTIVE
 | name                           | type | description | script            | function       | source  | inputs                         |
 |--------------------------------|------|-------------|-------------------|----------------|---------|--------------------------------|
 | NEGATIVE_PLEDGE_COVENANT       | Bool |             | mergent_filter.jl | bool_converter | MERGENT | NEGATIVE_PLEDGE_COVENANT       |
