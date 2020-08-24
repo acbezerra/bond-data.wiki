@@ -92,20 +92,28 @@
 
 
 ## Investments
-   | Category                   | Variable                       | TABLE                  | Type |
-   |----------------------------|--------------------------------|------------------------|------|
-   | 13. Asset sale clause      | ASSET_SALE_CLAUSE              | BONDHOLDER PROTECTIVE  | Bool |
-   | 13. Asset sale clause      | SALE_ASSETS                    | ISSUER RESTRICTIVE     | Bool |
-   | 13. Asset sale clause      | LIENS_IS                       | ISSUER RESTRICTIVE     | Bool |
-   | 13. Asset sale clause      | AFTER_ACQUIRED_PROPERTY_CLAUSE | BONDHOLDER PROTECTIVE  | Bool |
-   | 13. Asset sale clause      | SALE_XFER_ASSETS_UNRESTRICTED  | SUBSIDIARY RESTRICTIVE | Bool |
-   | 13. Asset sale clause      | LIENS_SUB                      | SUBSIDIARY RESTRICTIVE | Bool |
-   |----------------------------|--------------------------------|------------------------|------|
-   | 14. Invest. policy restrs. | INVESTMENTS                    | ISSUER RESTRICTIVE     | Bool |
-   | 14. Invest. policy restrs. | TRANSACTION_AFFILIATES         | ISSUER RESTRICTIVE     | Bool |
-   | 14. Invest. policy restrs. | STOCK_TRANSFER_SALE_DISP       | ISSUER RESTRICTIVE     | Bool |
-   | 14. Invest. policy restrs. | INVESTMENTS_UNRESTRICTED_SUBS  | SUBSIDIARY RESTRICTIVE | Bool |
-   | 14. Invest. policy restrs. | SUBSIDIARY_REDESIGNATION       | SUBSIDIARY RESTRICTIVE | Bool |
-   |----------------------------|--------------------------------|------------------------|------|
-   | 15. Merger restrictions    | CONSOLIDATION_MERGER           | ISSUER RESTRICTIVE     | Bool |
-   |----------------------------|--------------------------------|------------------------|------|
+
+### 13. Asset sale clause 
+| Variable                       | TABLE                  | Type |
+|--------------------------------|------------------------|------|
+| ASSET_SALE_CLAUSE              | BONDHOLDER PROTECTIVE  | Bool |
+| SALE_ASSETS                    | ISSUER RESTRICTIVE     | Bool |
+| LIENS_IS                       | ISSUER RESTRICTIVE     | Bool |
+| AFTER_ACQUIRED_PROPERTY_CLAUSE | BONDHOLDER PROTECTIVE  | Bool |
+| SALE_XFER_ASSETS_UNRESTRICTED  | SUBSIDIARY RESTRICTIVE | Bool |
+| LIENS_SUB                      | SUBSIDIARY RESTRICTIVE | Bool |
+
+### 14. Invest. policy restrs.
+| Variable                      | TABLE                  | Type |
+|-------------------------------|------------------------|------|
+| INVESTMENTS                   | ISSUER RESTRICTIVE     | Bool |
+| TRANSACTION_AFFILIATES        | ISSUER RESTRICTIVE     | Bool |
+| STOCK_TRANSFER_SALE_DISP      | ISSUER RESTRICTIVE     | Bool |
+| INVESTMENTS_UNRESTRICTED_SUBS | SUBSIDIARY RESTRICTIVE | Bool |
+| SUBSIDIARY_REDESIGNATION      | SUBSIDIARY RESTRICTIVE | Bool |
+
+
+### 15. Merger restrictions
+| Variable             | TABLE              | Type |
+|----------------------|--------------------|------|
+| CONSOLIDATION_MERGER | ISSUER RESTRICTIVE | Bool |
