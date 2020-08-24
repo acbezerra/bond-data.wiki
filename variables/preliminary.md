@@ -1,15 +1,21 @@
 
 ## Payouts 
-   | Category                   | Variable                       | TABLE                  | Type |
-   |----------------------------|--------------------------------|------------------------|------|
-   | 1. Dividend pmnt. restrs.  | DIVIDENDS_RELATED_PAYMENTS_IS  | ISSUER RESTRICTIVE     | Bool |
-   | 1. Dividend pmnt. restrs.  | DIVIDENDS_RELATED_PAYMENTS_SUB | SUBSIDIARY RESTRICTIVE | Bool |
-   |----------------------------|--------------------------------|------------------------|------|
-   | 2. Share repurchase restrs | RESTRICTED_PAYMENTS            | ISSUER RESTRICTIVE     | Bool |
-   | 2. Share repurchase restrs | ECONOMIC_COV_DEF               | BONDHOLDER PROTECTIVE  | Bool |
-   | 2. Share repurchase restrs | COVENANT_DEFEAS_WO_TAX_CONSEQ  | BONDHOLDER PROTECTIVE  | Bool |
-   | 2. Share repurchase restrs | LEGAL_DEFEASANCE               | BONDHOLDER PROTECTIVE  | Bool |
-   | 2. Share repurchase restrs | DEFEASANCE_WO_TAX_CONSEQ       | BONDHOLDER PROTECTIVE  | Bool |
+   
+### 1. Dividend pmnt. restrs. 
+   | Variable                       | TABLE                  | Type |
+   |--------------------------------|------------------------|------|
+   | DIVIDENDS_RELATED_PAYMENTS_IS  | ISSUER RESTRICTIVE     | Bool |
+   | DIVIDENDS_RELATED_PAYMENTS_SUB | SUBSIDIARY RESTRICTIVE | Bool |
+   |--------------------------------|------------------------|------|
+
+### 2. Share repurchase restrs 
+   | Variable                      | TABLE                 | Type |
+   |-------------------------------|-----------------------|------| 
+   | RESTRICTED_PAYMENTS           | ISSUER RESTRICTIVE    | Bool |
+   | ECONOMIC_COV_DEF              | BONDHOLDER PROTECTIVE | Bool |
+   | COVENANT_DEFEAS_WO_TAX_CONSEQ | BONDHOLDER PROTECTIVE | Bool |
+   | LEGAL_DEFEASANCE              | BONDHOLDER PROTECTIVE | Bool |
+   | DEFEASANCE_WO_TAX_CONSEQ      | BONDHOLDER PROTECTIVE | Bool |
 
 
 ## Financing Act.
@@ -75,4 +81,3 @@
    |----------------------------|--------------------------------|------------------------|------|
    | 15. Merger restrictions    | CONSOLIDATION_MERGER           | ISSUER RESTRICTIVE     | Bool |
    |----------------------------|--------------------------------|------------------------|------|
-

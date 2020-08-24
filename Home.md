@@ -11,4 +11,4 @@ Welcome to the bond-data wiki!
 
 ## Variables
 - [Variables used in the analysis](Variables)
-- [Covenant Variables Grouping](preliminary.md)
+- [Covenant Variables Grouping](preliminary)
