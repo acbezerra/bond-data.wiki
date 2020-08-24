@@ -108,3 +108,4 @@
 | SALES_LEASEBACK_SUB            | Bool |             | mergent_filter.jl | bool_converter | MERGENT | SALES_LEASEBACK_SUB            |
 | LIENS_SUB                      | Bool |             | mergent_filter.jl | bool_converter | MERGENT | LIENS_SUB                      |
 | FIXED_CHARGE_COVERAGE_SUB      | Bool |             | mergent_filter.jl | bool_converter | MERGENT | FIXED_CHARGE_COVERAGE_SUB      |
+| LEVERAGE_TEST_SUB              | Bool |             | mergent_filter.jl | bool_converter | MERGENT | LEVERAGE_TEST_SUB              |
