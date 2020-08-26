@@ -2,12 +2,16 @@
 See: [MERGENT variables converted to Boolean](MERGENT-variables-converted-to-Boolean)
 
 
-# Corporate Bonds with Missing Covenant Data
-| Sample                                       | \# Bonds     | \# Bonds w/ Missing Covenant Data | \%                     |
-| ------:                                      | -----------: | ----------:                       | ---------------------: |
-| All US Corporate Bonds                       | 138833       | 117182                            | 84.41                  |
-| US Corporate Bonds, excluding MTNs           | 33502        | 11969                             | 35.73                  |
-| no MTNs nor bonds w/ missing SUBSEQUENT_DATA | 33502        | 5540                              | 16.54                  |
+# Dollar-Denominated US Corporate Bonds with Missing Covenant Data
+Data computed for MERGENT FISD sample of bonds maturing after December 2011. 
+
+| Sub-sample                                       | Total        | Missing Covenant Data | \%                     |
+| ------:                                      | -----------: | ----------:           | ---------------------: |
+| All US Corporate Bonds                       | 138,833       | 117,182               | 84.41                  |
+| US Corporate Bonds, excluding MTNs           | 33,502       | 11,969                | 35.73                  |
+| no MTNs nor bonds w/ missing SUBSEQUENT_DATA | 10,306       | 5,540                 | 53.76                  |
+|----------------------------------------------|--------------|-----------------------|------------------------|
+
 
 
 
