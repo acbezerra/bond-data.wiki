@@ -3,11 +3,11 @@ See: [MERGENT variables converted to Boolean](MERGENT-variables-converted-to-Boo
 
 
 # Corporate Bonds with Missing Covenant Data
-| Sample                                       | \# Bonds w/ Missing Covenant Data | \# Bonds    | \%                     |
-| ------:                                      | -----------:                      | ----------: | ---------------------: |
-| All US Corporate Bonds                       | $$117182$$                        | $$138833$$  | $$84.41$$              |
-| US Corporate Bonds, excluding MTNs           | $$11969$$                         | $$33502$$   | $$35.73$$              |
-| no MTNs nor bonds w/ missing SUBSEQUENT_DATA | $$5540$$                          | $$33502$$   | $$16.54$$              |
+| Sample                                       | \# Bonds     | \# Bonds w/ Missing Covenant Data | \%                     |
+| ------:                                      | -----------: | ----------:                       | ---------------------: |
+| All US Corporate Bonds                       | 138833       | 117182                            | 84.41                  |
+| US Corporate Bonds, excluding MTNs           | 33502        | 11969                             | 35.73                  |
+| no MTNs nor bonds w/ missing SUBSEQUENT_DATA | 33502        | 5540                              | 16.54                  |
 
 
 
