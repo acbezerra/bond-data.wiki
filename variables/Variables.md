@@ -1,6 +1,15 @@
 ## MERGENT variables
 See: [MERGENT variables converted to Boolean](MERGENT-variables-converted-to-Boolean)
 
+
+# Corporate Bonds with Missing Covenant Data
+| ex_mtn                                              | missing_cov  | total       | perc                   |
+| ------:                                             | -----------: | ----------: | ---------------------: |
+| all corp bonds                                      | $117182$     | $138833$    | $84.41$                |
+| excluding MTNs                                      | $11969$      | $33502$     | $35.73$                |
+| excluding MTNs and bonds w/ missing SUBSEQUENT DATA | $5540$       | $33502$     | $16.54$                |
+
+
 ## Variables created in the analysis
 
 ### Dates
