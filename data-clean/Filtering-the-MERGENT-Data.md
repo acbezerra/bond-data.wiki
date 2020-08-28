@@ -28,7 +28,7 @@ Data computed for MERGENT FISD sample of bonds maturing after December 2011.
 | Excluding MTNs and bonds w/ missing covenant AND subsequent data | 27,962       | 6,429                 | 22.99       | 4,766                   | 17.04                 |
 
 # Other stats
-Number of bonds selected (including MTNs): 28080 out of 138833 (20.23%)
-Number of selected MTNs: 118 out of 105331 (0.11%)
-Number of convertible bonds among selected bonds: 2855 (10.17%)
+- Number of bonds selected (including MTNs): 28080 out of 138833 (20.23%)
+- Number of selected MTNs: 118 out of 105331 (0.11%)
+- Number of convertible bonds among selected bonds: 2855 (10.17%)
 
