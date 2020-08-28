@@ -30,7 +30,7 @@
 | mtn         | Bool    | `1` if MTN flag is "Y", `0` otherwise                                    | mergent_filter      |                 | MERGENT | MTN                                                                 |
 | subseq_data | Bool    | `1` if SUBSEQUENT_DATA flag is "Y", `0` otherwise                        | mergent_filter      |                 | MERGENT | SUBSEQUENT_DATA                                                     |
 | cov_data    | Bool    | `1` if any covenant variable is non-missing, `0` otherwise               | mergent_filter      |                 | MERGENT | [Covenant variables](Covenant-Categories)                           |
-| convertible | Bool    | `1` if any convertible variable is non-missing and not "N", `0`otherwise | mergent_filter      |                 | MERGENT | varibles in the CONVERTIBLE and CONVERTIBLE_ADDITIONAL_TERMS tables |
+| convertible | Bool    | `1` if any convertible variable is non-missing and not "N", `0`otherwise | mergent_filter      |                 | MERGENT | variables in the CONVERTIBLE and CONVERTIBLE_ADDITIONAL_TERMS tables |
 | ig          | Bool    | `1` when bond is rated IG, `0` otherwise                                 | merge_trace_mergent | ig_classifier   | MERGENT | RATING RATING_TYPE                                                  |
 | age         | Float64 | age as of trd execution date                                             | merge_trace_mergent | compute_age_ttm | MERGED  | issuance_date trd_exctn_date                                        |
 | ttm         | Float64 | ttm as of trd execution date                                             | merge_trace_mergent | compute_age_ttm | MERGED  | trd_exctn_date maturity_date                                        |
