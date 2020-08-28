@@ -34,3 +34,6 @@
 | ig          | Bool    | `1` when bond is rated IG, `0` otherwise                                 | merge_trace_mergent | ig_classifier   | MERGENT | RATING RATING_TYPE                                                  |
 | age         | Float64 | age as of trd execution date                                             | merge_trace_mergent | compute_age_ttm | MERGED  | issuance_date trd_exctn_date                                        |
 | ttm         | Float64 | ttm as of trd execution date                                             | merge_trace_mergent | compute_age_ttm | MERGED  | trd_exctn_date maturity_date                                        |
+
+### Covenant Groups 
+See: [Covenant categories](Covenant-Categories)
