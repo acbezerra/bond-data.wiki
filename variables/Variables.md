@@ -1,6 +1,3 @@
-## MERGENT variables
-See: [MERGENT variables converted to Boolean](MERGENT-variables-converted-to-Boolean)
-
 
 # Dollar-Denominated US Corporate Bonds with Missing Covenant Data
 Data computed for MERGENT FISD sample of bonds maturing after December 2011. 

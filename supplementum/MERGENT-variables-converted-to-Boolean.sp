@@ -1,3 +1,6 @@
+# vim: set ft=pandoc  :
+
+
 - [Bondholder Protective](#bondholder-protective)
 - [Convertible](#convertible)
 - [Coupon Info](#coupon-info)
