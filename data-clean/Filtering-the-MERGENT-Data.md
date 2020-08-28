@@ -15,3 +15,20 @@
 1. Drops columns not used in the analysis;
 2. Parses variables listed in [MERGENT variables converted to Boolean](MERGENT-variables-converted-to-Boolean) to boolean;
 3. Saves filtered dataframe in `./data/MERGENT` dir.
+
+
+
+# Dollar-Denominated US Corporate Bonds with Missing Covenant Data
+Data computed for MERGENT FISD sample of bonds maturing after December 2011. 
+
+| Sample                                                           | Total        | Missing Covenant Data | \%          | Missing Subsequent Data | \%                    |
+| ------:                                                          | -----------: | ------------------:   | ----------: | -----------:            | --------------------: |
+| All (USD) US Corporate Bonds                                     | 138,833      | 117,182               | 84.41       | 28,084                  | 20.23                 |
+| Excluding MTNs                                                   | 33,502       | 21,533                | 64.27       | 10,306                  | 30.76                 |
+| Excluding MTNs and bonds w/ missing covenant AND subsequent data | 27,962       | 6,429                 | 22.99       | 4,766                   | 17.04                 |
+
+# Other stats
+Number of bonds selected (including MTNs): 28080 out of 138833 (20.23%)
+Number of selected MTNs: 118 out of 105331 (0.11%)
+Number of convertible bonds among selected bonds: 2855 (10.17%)
+

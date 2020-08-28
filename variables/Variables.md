@@ -1,14 +1,4 @@
 
-# Dollar-Denominated US Corporate Bonds with Missing Covenant Data
-Data computed for MERGENT FISD sample of bonds maturing after December 2011. 
-
-| Sample                                                           | Total        | Missing Covenant Data | \%          | Missing Subsequent Data | \%                    |
-| ------:                                                          | -----------: | ------------------:   | ----------: | -----------:            | --------------------: |
-| All (USD) US Corporate Bonds                                     | 138,833      | 117,182               | 84.41       | 28,084                  | 20.23                 |
-| Excluding MTNs                                                   | 33,502       | 21,533                | 64.27       | 10,306                  | 30.76                 |
-| Excluding MTNs and bonds w/ missing covenant data                | 11,969       | 11,969                | 100.00      | 5,540                   | 46.29                 |
-| Excluding MTNs and bonds w/ missing covenant AND subsequent data | 27,962       | 6,429                 | 22.99       | 4,766                   | 17.04                 |
-
 
 ## Variables created in the analysis
 
