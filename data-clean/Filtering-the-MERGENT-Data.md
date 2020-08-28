@@ -16,8 +16,6 @@
 2. Parses variables listed in [MERGENT variables converted to Boolean](MERGENT-variables-converted-to-Boolean) to boolean;
 3. Saves filtered dataframe in `./data/MERGENT` dir.
 
-
-
 ## Dollar-Denominated US Corporate Bonds with Missing Covenant Data
 Data computed for MERGENT FISD sample of bonds maturing after December 2011. 
 
