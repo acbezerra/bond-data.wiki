@@ -18,6 +18,8 @@
 
 
 ## Dollar-Denominated Corporate MTNs filed under Rule 415:
+FISD does not record covenant information for MTNs.
+
 | N         | Y           | missing  | Total       | (\%)                 |
 | --------: | ----------: | -------: | ----------: | -------------------: |
 | 2,607     | 102,678     | 46       | 105,331     | 97.48                |
