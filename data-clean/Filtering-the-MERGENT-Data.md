@@ -13,8 +13,14 @@
 
 ## Filtering the DataFrame
 1. Drops columns not used in the analysis;
-2. Parses variables listed in [MERGENT variables converted to Boolean](MERGENT-variables-converted-to-Boolean) to boolean;
-3. Saves filtered dataframe in `./data/MERGENT` dir.
+<!-- 2. Parses variables listed in [MERGENT variables converted to Boolean](MERGENT-variables-converted-to-Boolean) to boolean; -->
+2. Saves filtered dataframe in `./data/MERGENT` dir.
+
+
+## Dollar-Denominated Corporate MTNs filed under Rule 415:
+| N         | Y           | missing  | Total       | (\%)                 |
+| --------: | ----------: | -------: | ----------: | -------------------: |
+| 2,607     | 102,678     | 46       | 105,331     | 97.48                |
 
 ## Dollar-Denominated US Corporate Bonds with Missing Covenant Data
 Data computed for MERGENT FISD sample of bonds maturing after December 2011. 
