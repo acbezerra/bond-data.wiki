@@ -1,15 +1,16 @@
 ## Variables created in the analysis
 
 ### Dates
- name           | type  | description                 | script              | function                  | source  | inputs 
- -------------- | ----- | --------------------------- | ------------------- | ------------------------- | ------- | ------------
- trd_exctn_yr   | Int64 | trade execution year        | trace_clean_step_1  | trace_preprocesser        | TRACE   | trd_exctn_dt
- trd_exctn_mo   | Int64 | trade execution month       | trace_clean_step_1  | trace_preprocesser        | TRACE   | trd_exctn_dt
- trd_exctn_date | Date  | trade execution date        | trace_filter        | filter_days_to_settlement | TRACE   | trd_exctn_dt
- stlmnt_date    | Date  | trade execution date        | trace_filter        | filter_days_to_settlement | TRACE   | stlmnt_dt
- rating_date    | Date  | date when rating was issued | merge_trace_mergent | get_mergent_fisd_df       | MERGENT | RATING_DATE
- issuance_date  | Date  | issuance date               | merge_trace_mergent | compute_age_ttm           | MERGENT | OFFERING_DATE
- maturity_date  | Date  | maturity date               | merge_trace_mergent | compute_age_ttm           | MERGENT | MATURITY
+| name           | type  | description                 | script              | function                  | source  | inputs        |
+|----------------|-------|-----------------------------|---------------------|---------------------------|---------|---------------|
+| trd_exctn_yr   | Int64 | trade execution year        | trace_clean_step_1  | trace_preprocesser        | TRACE   | trd_exctn_dt  |
+| trd_exctn_qtr  | Int64 | trade execution quarter     | trace_clean_step_1  | trace_preprocesser        | TRACE   | trd_exctn_dt  |
+| trd_exctn_mo   | Int64 | trade execution month       | trace_clean_step_1  | trace_preprocesser        | TRACE   | trd_exctn_dt  |
+| trd_exctn_date | Date  | trade execution date        | trace_filter        | filter_days_to_settlement | TRACE   | trd_exctn_dt  |
+| stlmnt_date    | Date  | trade execution date        | trace_filter        | filter_days_to_settlement | TRACE   | stlmnt_dt     |
+| rating_date    | Date  | date when rating was issued | merge_trace_mergent | get_mergent_fisd_df       | MERGENT | RATING_DATE   |
+| issuance_date  | Date  | issuance date               | merge_trace_mergent | compute_age_ttm           | MERGENT | OFFERING_DATE |
+| maturity_date  | Date  | maturity date               | merge_trace_mergent | compute_age_ttm           | MERGENT | MATURITY      |
 
 ### Trades Characteristics
  name | type | description&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | script | function | source | inputs
