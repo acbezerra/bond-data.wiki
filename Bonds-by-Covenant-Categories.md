@@ -1,0 +1,15 @@
+2019Q2_cov_cat_bonds_perc_sbm_total.png
+2019Q2_cov_cat_bonds_perc_total.png
+2019Q2_cov_cat_bonds_value.png
+
+2019Q2_cov_cat_count_perc_sbm_total.png
+2019Q2_cov_cat_count_perc_total.png
+2019Q2_cov_cat_count_value.png
+
+2019Q2_cov_cat_issuers_perc_sbm_total.png
+2019Q2_cov_cat_issuers_perc_total.png
+2019Q2_cov_cat_issuers_value.png
+
+2019Q2_cov_cat_volume_perc_sbm_total.png
+2019Q2_cov_cat_volume_perc_total.png
+2019Q2_cov_cat_volume_value.png
