@@ -1,6 +1,7 @@
 
 ## By Covenant Categories
 - [Bonds](Bonds-by-Covenant-Categories)
+- [Trade Count](Trade-Count-by-Covenant-Categories)
 
 ## By Number of Covenant Categories
 - [Bonds](Bonds-by-Number-of-Covenant-Categories)
