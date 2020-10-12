@@ -22,5 +22,6 @@ Welcome to the bond-data wiki!
 
 ### By Number of Covenant Categories
 - [Bonds](Bonds-by-Number-of-Covenant-Categories)
+- [Trade Count](Trade-Count-by-Number-of-Covenant-Categories)
 - [Issuers](Issuers-by-Number-of-Covenant-Categories)
 - [Volume](Volume-by-Number-of-Covenant-Categories)
