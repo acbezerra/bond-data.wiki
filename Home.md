@@ -13,7 +13,7 @@ Welcome to the bond-data wiki!
 - [Variables used in the analysis](Variables)
 - [Covenant Variables Grouping](Covenant-Categories)
 
-## Plots
+## Plots by Quarter
 ### By Covenant Categories - 2019
 - Bonds: [Q1](Bonds-by-Covenant-Categories-2019Q1), [Q2](Bonds-by-Covenant-Categories-2019Q2), [Q3](Bonds-by-Covenant-Categories-2019Q3)
 - Trade Count: [Q1](Trade-Count-by-Covenant-Categories-2019Q1), [Q2](Trade-Count-by-Covenant-Categories-2019Q2), [Q3](Trade-Count-by-Covenant-Categories-2019Q3)
