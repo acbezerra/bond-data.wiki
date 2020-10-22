@@ -15,7 +15,7 @@ Welcome to the bond-data wiki!
 
 ## Plots
 ### By Covenant Categories
-- [Bonds](Bonds-by-Covenant-Categories)
+- Bonds: [2019Q2](Bonds-by-Covenant-Categories-2019Q2)
 - [Trade Count](Trade-Count-by-Covenant-Categories)
 - [Issuers](Issuers-by-Covenant-Categories)
 - [Volume](Volume-by-Covenant-Categories)
