@@ -17,8 +17,8 @@ Welcome to the bond-data wiki!
 ### By Covenant Categories - 2019
 - Bonds: [Q1](Bonds-by-Covenant-Categories-2019Q1), [Q2](Bonds-by-Covenant-Categories-2019Q2), [Q3](Bonds-by-Covenant-Categories-2019Q3)
 - Trade Count: [Q1](Trade-Count-by-Covenant-Categories-2019Q1), [Q2](Trade-Count-by-Covenant-Categories-2019Q2), [Q3](Trade-Count-by-Covenant-Categories-2019Q3)
-- [Issuers](Issuers-by-Covenant-Categories)
-- [Volume](Volume-by-Covenant-Categories)
+- Issuers: [Q1](Issuers-by-Covenant-Categories-2019Q1), [Q2](Issuers-by-Covenant-Categories-2019Q2), [Q3](Issuers-by-Covenant-Categories-2019Q3)
+- Volume: [Q1](Volume-by-Covenant-Categories-2019Q1), [Q2](Volume-by-Covenant-Categories-2019Q2), [Q3](Volume-by-Covenant-Categories-2019Q3)
 
 ### By Number of Covenant Categories
 - [Bonds](Bonds-by-Number-of-Covenant-Categories)
