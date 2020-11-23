@@ -13,7 +13,7 @@
 | All    | 685,733     | 2,539,034    | 3,224,767   | 27.01       | 21.26         | 78.74         |
 
 ## Trade Volume
-| Credit Rating        | ATS   <br> (USD tn)         | OTC       <br> (USD tn)      | All    <br> (USD tn)         | ATS/OTC <br> (%) | ATS/Total <br> (%) | OTC/Total <br> (%) |
+| Credit Rating        | ATS   <br> (USD tn)         | OTC       <br> (USD tn)      | All    <br> (USD tn)         | ATS/OTC (%) | ATS/Total (%) | OTC/Total (%) |
 | :-----: | ------------:  | --------------: | --------------: | -------:    | ---------:    | ---------:    |
 | IG     | 53.99          | 926.64          | 980.63          | 5.83        | 5.51          | 94.49         |
  | HY     | 21.81          | 322.05          | 343.87          | 6.77        | 6.34          | 93.66         |
