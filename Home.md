@@ -13,6 +13,9 @@ Welcome to the bond-data wiki!
 - [Variables used in the analysis](Variables)
 - [Covenant Variables Grouping](Covenant-Categories)
 
+## Tables
+- SMTH SMTH: [SMTH SMTH](table-1)
+
 ## Quarterly Data Plots
 ### By Covenant Categories - 2019
 - Bonds: [Q1](Bonds-by-Covenant-Categories-2019Q1), [Q2](Bonds-by-Covenant-Categories-2019Q2), [Q3](Bonds-by-Covenant-Categories-2019Q3)
