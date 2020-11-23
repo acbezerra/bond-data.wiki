@@ -13,8 +13,8 @@ Welcome to the bond-data wiki!
 - [Variables used in the analysis](Variables)
 - [Covenant Variables Grouping](Covenant-Categories)
 
-## Tables
-- [Statistics Tables for All US Corporate Bonds (with and without Covenants)](Statistics-Tables-for-All-US-Corporate-Bonds-(with-and-without-Covenants))
+## Statistics Tables
+- [All US Corporate Bonds (with and without Covenants)](Statistics-Tables-for-All-US-Corporate-Bonds-(with-and-without-Covenants))
 
 ## Quarterly Data Plots
 ### By Covenant Categories - 2019
