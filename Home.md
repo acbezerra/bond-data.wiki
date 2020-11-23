@@ -14,7 +14,7 @@ Welcome to the bond-data wiki!
 - [Covenant Variables Grouping](Covenant-Categories)
 
 ## Tables
-- SMTH SMTH: [SMTH SMTH](table-1)
+- [Statistics Tables for All US Corporate Bonds (with and without Covenants)](Statistics-Tables-for-All-US-Corporate-Bonds-(with-and-without-Covenants))
 
 ## Quarterly Data Plots
 ### By Covenant Categories - 2019
