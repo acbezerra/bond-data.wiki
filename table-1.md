@@ -1,4 +1,4 @@
-|                |        | ATS <br>  (USD tn) | OTC  (USD tn)   | All  (USD tn)   | ATS/OTC (%) | ATS/Total (%) | OTC/Total (%) |
+|                |        | ATS <br>  (USD tn) | OTC <br> (USD tn)   | All <br> (USD tn)   | ATS/OTC (%) | ATS/Total (%) | OTC/Total (%) |
 | -------------: | -----: | ------------:  | --------------: | --------------: | -------:    | ---------:    | ---------:    |
 | Bond Count     | IG     | 8,903.00       | 10,071.00       | 10,075.00       | 88.40       | 88.37         | 99.96         |
 | Bond Count     | HY     | 2,976.00       | 6,806.00        | 6,808.00        | 43.73       | 43.71         | 99.97         |
