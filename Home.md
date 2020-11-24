@@ -14,8 +14,10 @@ Welcome to the bond-data wiki!
 - [Covenant Variables Grouping](Covenant-Categories)
 
 ## Statistics Tables - 2019Q3
-- [All US Corporate Bonds (with and without Covenants)](Statistics-Tables-for-All-US-Corporate-Bonds-(with-and-without-Covenants))
-- [Small Trades](tmp1)
+
+### All US Corporate Bonds (with and without Covenants)
+- [All Trades](Statistics-for-All-US-Corporate-Bonds-(with-and-without-Covenants))
+- [Small Trades](Small-Trades-Statistics-for-All-US-Corporate-Bonds-(with-and-without-Covenants))
 
 ## Quarterly Data Plots
 ### By Covenant Categories - 2019
