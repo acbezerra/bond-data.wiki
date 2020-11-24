@@ -1,14 +1,20 @@
 
 ## Trade Count
 
-|  |                   ATS           | |                        |                  | OTC             |                        |                  
-| All             |                        |
+### ATS
+| Credit Rating | Small Trades     | All Trades    | Share (%)              | 
+| :-----:       | ---------------: | ------------: | ---------------------: | 
+| IG            | 417,369          | 486,718       | 85.75                  | 
+| HY            | 174,621          | 199,015       | 87.74                  | 
+| All           | 591,990          | 685,733       | 86.33                  | 
+
 
 | Credit Rating | ATS <br> Small Trades     | ATS <br> All Trades    | ATS <br> Share (%)              | OTC <br> Small Trades     | OTC <br> All Trades      | OTC <br> Share (%)              | ATS + OTC <br> Small Trades     | ATS + OTC <br> All Trades      | ATS + OTC <br> Share (%)              |
 | :-----:       | ---------------: | ------------: | ---------------------: | ---------------: | --------------: | ---------------------: | ---------------: | --------------: | ---------------------: |
 | IG            | 417,369          | 486,718       | 85.75                  | 1,324,843        | 1,889,545       | 70.11                  | 1,742,212        | 2,376,263       | 73.32                  |
 | HY            | 174,621          | 199,015       | 87.74                  | 444,826          | 649,489         | 68.49                  | 619,447          | 848,504         | 73                     |
 | All           | 591,990          | 685,733       | 86.33                  | 1,769,669        | 2,539,034       | 69.70                  | 2,361,659        | 3,224,767       | 73.24                  |
+
 
 ## Trade Volume
 | cr     | small*trade*ats  | trade_ats  | small*trade*share_ats  | small*trade*otc  | trade_otc   | small*trade*share_otc  | small*trade*all  | trade_all   | small*trade*share_all  |
