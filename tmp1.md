@@ -1,7 +1,7 @@
 
 ## Trade Count
 
-|  |                  | ATS           |                        |                  | OTC             |                        |                  
+|  |                   ATS           ||                        |                  | OTC             |                        |                  
 | All             |                        |
 | :-----:       | ---------------: | ------------: | ---------------------: | ---------------: | --------------: | ---------------------: | ---------------: | --------------: | ---------------------: |
 | Credit Rating | Small Trades     | All Trades    | Share (%)              | Small Trades     | All Trades      | Share (%)              | Small Trades     | All Trades      | Share (%)              |
