@@ -14,6 +14,7 @@ Welcome to the bond-data wiki!
 - [Covenant Variables Grouping](Covenant-Categories)
 
 ## Statistics Tables - 2019Q3
+Bond count, trade count and trade volume.
 
 ### All US Corporate Bonds (with and without Covenants)
 - [All Trades](Statistics-for-All-US-Corporate-Bonds-(with-and-without-Covenants))
