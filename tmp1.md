@@ -3,7 +3,8 @@
 
 |  |                   ATS           | |                        |                  | OTC             |                        |                  
 | All             |                        |
-| Credit Rating | Small Trades     | All Trades    | Share (%)              | Small Trades     | All Trades      | Share (%)              | Small Trades     | All Trades      | Share (%)              |
+
+| Credit Rating | ATS <br> Small Trades     | ATS <br> All Trades    | ATS <br> Share (%)              | Small Trades     | All Trades      | Share (%)              | Small Trades     | All Trades      | Share (%)              |
 | :-----:       | ---------------: | ------------: | ---------------------: | ---------------: | --------------: | ---------------------: | ---------------: | --------------: | ---------------------: |
 | IG            | 417,369          | 486,718       | 85.75                  | 1,324,843        | 1,889,545       | 70.11                  | 1,742,212        | 2,376,263       | 73.32                  |
 | HY            | 174,621          | 199,015       | 87.74                  | 444,826          | 649,489         | 68.49                  | 619,447          | 848,504         | 73                     |
